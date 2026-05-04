@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frontend Mentor | Multi-step form</title>
+    <style>
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+      }
+
+      .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .box {
+        display: flex;
+        width: 860px;
+        height: 520px;
+        border: 2px solid black;
+        border-radius: 10px;
+        padding: 20px;
+        gap: 50px;
+        position: relative;
+      }
+
+      .sidebar {
+        background-image: url(bg-sidebar-desktop.svg);
+        padding: 20px;
+        height: 480px;
+        width: 230px;
+        border-radius: 10px;
+        color: white;
+        text-transform: uppercase;
+        font-family: sans-serif;
+      }
+
+      .step-1 {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .boxes {
+        display: flex;
+        gap: 20px;
+        flex-direction: column;
+      }
+
+      .online {
+        display: flex;
+        width: 450px;
+        height: 35px;
+        align-items: center;
+        border-radius: 10px;
+        justify-content: space-around;
+        border: 2px solid black;
+        padding: 20px;
+      }
+
+      .first-tick,
+      .second-tick,
+      .third-tick {
+        background-color: transparent;
+        border: 0.5px solid gray;
+        width: 20px;
+        height: 20px;
+      }
+
+      .checked {
+        background-color: blue;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .hidden {
+        display: none;
+      }
+
+      .back {
+        display: flex;
+        margin-top: 50px;
+        justify-content: space-between;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="box">
+        <div class="sidebar">
+          <span>Step 1</span>
+          <p>Your info</p>
+          <span>Step 2</span>
+          <p>Select plan</p>
+          <span>Step 3</span>
+          <p>Add-ons</p>
+          <span>Step 4</span>
+          <p>Summary</p>
+        </div>
+        <div class="step-1">
+          <div class="pers">
+            <h1>Pick add-ons</h1>
+            <p style="opacity: 50%">
+              Add-ons help enhance your gaming experience.
+            </p>
+          </div>
+          <div class="boxes">
+            <div class="online">
+              <button class="first-tick">
+                <img src="icon-checkmark.svg" class="tick1 hidden" />
+              </button>
+              <div class="col">
+                <p>Online service</p>
+                <span style="opacity: 40%">Access to multiplayer games</span>
+              </div>
+              <span>+$1/mo</span>
+            </div>
+            <div class="online">
+              <button class="second-tick">
+                <img src="icon-checkmark.svg" class="tick2 hidden" />
+              </button>
+              <div class="col">
+                <p>Larger storage</p>
+                <span style="opacity: 40%">Extra 1TB of cloud save</span>
+              </div>
+              <span>+$1/mo</span>
+            </div>
+            <div class="online">
+              <button class="third-tick">
+                <img src="icon-checkmark.svg" class="tick3 hidden" />
+              </button>
+              <div class="col">
+                <p>Customizable Profile</p>
+                <span style="opacity: 40%">Custom theme on your profile</span>
+              </div>
+              <span>+$2/mo</span>
+            </div>
+          </div>
+
+          <div class="back">
+            <a
+              href="index2.html"
+              style="opacity: 70%; color: gray; text-decoration: none"
+              >Go Back</a
+            >
+            <button
+              class="next"
+              style="
+                width: 100px;
+                height: 40px;
+                background-color: rgb(0, 0, 81);
+                border: none;
+                border-radius: 10px;
+                color: white;
+                position: absolute;
+                top: 460px;
+                left: 710px;
+              "
+            >
+              <a href="indexx.html" style="color: white; text-decoration: none"
+                >Next Step</a
+              >
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const firstTick = document.querySelector(".first-tick");
+      const secondTick = document.querySelector(".second-tick");
+      const thirdTick = document.querySelector(".third-tick");
+      const tick1 = document.querySelector(".tick1");
+      const tick2 = document.querySelector(".tick2");
+      const tick3 = document.querySelector(".tick3");
+
+      firstTick.addEventListener("click", function () {
+        firstTick.classList.toggle("checked");
+        tick1.classList.toggle("hidden");
+      });
+
+      secondTick.addEventListener("click", function () {
+        secondTick.classList.toggle("checked");
+        tick2.classList.toggle("hidden");
+      });
+
+      thirdTick.addEventListener("click", function () {
+        thirdTick.classList.toggle("checked");
+        tick3.classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>

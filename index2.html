@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    body {
+      background-color: antiquewhite;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: sans-serif;
+    }
+    .container {
+      background-color: white;
+      border-radius: 10px;
+      display: flex;
+      flex-direction: row;
+      gap: 50px;
+      padding: 10px;
+      width: 1000px;
+      height: 600px;
+      position: relative;
+    }
+    .left {
+      display: flex;
+      flex-direction: column;
+      background-image: url(bg-sidebar-desktop.svg);
+      border-radius: 10px;
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      width: 30%;
+      color: white;
+    }
+    .rowLeft {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      padding: 20px;
+      gap: 10px;
+    }
+    .btn {
+      height: 40px;
+      width: 40px;
+      border: white solid;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 100%;
+    }
+    .colLeft {
+      display: flex;
+      flex-direction: column;
+    }
+    p {
+      font-size: 15px;
+      color: gray;
+    }
+    h2 {
+      font-size: 20px;
+    }
+
+    .right {
+      display: flex;
+      flex-direction: column;
+      width: 70%;
+      gap: 10px;
+      padding: 20px;
+      margin-top: 10px;
+    }
+
+    h1 {
+      color: blue;
+    }
+    span {
+      color: gray;
+    }
+    h3 {
+      font-size: 15px;
+      color: blue;
+    }
+    input {
+      padding: 10px;
+    }
+    .eki {
+      background-color: blue;
+    }
+    .box {
+      padding: 10px;
+      margin-top: 50px;
+      padding-left: 20px;
+      border: gray solid;
+      border-radius: 10px;
+      width: 150px;
+      height: 200px;
+    }
+    .rowRight {
+      display: flex;
+      flex-direction: row;
+      gap: 10px;
+    }
+    .btnNext {
+      padding: 10px;
+      padding-left: 20px;
+      padding-right: 20px;
+      margin-top: 100px;
+      font-size: large;
+      background-color: blue;
+      color: white;
+      border-radius: 10px;
+      border: none;
+      position: absolute;
+      right: 90px;
+    }
+    .btnBack {
+      padding: 10px;
+      padding-left: 20px;
+      padding-right: 20px;
+      margin-top: 100px;
+      font-size: large;
+      background-color: blue;
+      color: white;
+      border-radius: 10px;
+      border: none;
+      position: absolute;
+      right: 560px;
+      top: 440px;
+    }
+  </style>
+  <body>
+    <div class="container">
+      <div class="left">
+        <div class="rowLeft">
+          <div class="bir btn">1</div>
+          <div class="colLeft">
+            <p>STEP 1</p>
+            <h2>YOUR INFO</h2>
+          </div>
+        </div>
+        <div class="rowLeft">
+          <div class="eki btn">2</div>
+          <div class="colLeft">
+            <p>STEP 2</p>
+            <h2>SELECT PLAN</h2>
+          </div>
+        </div>
+        <div class="rowLeft">
+          <div class="uw btn">3</div>
+          <div class="colLeft">
+            <p>STEP 3</p>
+            <h2>ADD-ONS</h2>
+          </div>
+        </div>
+        <div class="rowLeft">
+          <div class="tort btn">4</div>
+          <div class="colLeft">
+            <p>STEP 4</p>
+            <h2>SUMMARY</h2>
+          </div>
+        </div>
+      </div>
+      <div class="right">
+        <h1>Select your plan</h1>
+        <span>You have the option of monthly or yearly billing.</span>
+        <div class="rowRight">
+          <div class="box">
+            <img src="icon-arcade.svg" />
+            <h4>Arcade</h4>
+            <span>$9/mo</span>
+          </div>
+          <div class="box">
+            <img src="icon-advanced.svg" />
+            <h4>Advanced</h4>
+            <span>$12/mo</span>
+          </div>
+          <div class="box">
+            <img src="icon-pro.svg" />
+            <h4>Pro</h4>
+            <span>$15/mo</span>
+          </div>
+        </div>
+        <div class="bottomRight">
+          <button class="btnNext"><a href="index3.html"></a> Next Step</button>
+        </div>
+        <div class="bottomRight">
+          <button class="btnBack"><a href="index.html"></a>Go Back</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
